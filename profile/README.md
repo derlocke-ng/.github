@@ -3,6 +3,7 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/derlocke-ng?style=flat-square&logo=github&label=followers)](https://github.com/derlocke-ng?tab=followers)
 [![Website](https://img.shields.io/badge/website-derlocke.com-0a7ea4?style=flat-square)](https://derlocke.com)
+[![Website](https://img.shields.io/badge/website-kiwi-network.eu-0a7ea4?style=flat-square)](https://kiwi-network.eu)
 [![PayPal](https://img.shields.io/badge/PayPal-support%20the%20work-0070ba?style=flat-square&logo=paypal&logoColor=white)](https://paypal.me/derlockeNG)
 
 IT freelancer in Germany, building Linux desktop tools, private-networking software, self-hosted
