@@ -21,7 +21,4 @@ know that it is already being exploited. We keep you informed while we work on i
 
 Security fixes go into the newest release only. Update to the newest release to get them.
 
-## Made with AI
-
-These projects are developed with the help of AI: Anthropic's Claude and GitHub Copilot. Releases are tested and checked
-before they go out. Mistakes can still happen, so please tell us when you find one.
+Made with the help of AI (Anthropic's Claude, GitHub Copilot) and tested before every release. Mistakes can still happen.
