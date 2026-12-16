@@ -6,6 +6,10 @@ of its own. [kiwi-server](https://github.com/derlocke-ng/kiwi-server/security/po
 
 If you find a security problem, please tell us privately first, so that a fix is out before others learn about it.
 
+> [!NOTE]
+> Made with the help of AI (Anthropic's Claude, GitHub Copilot) and tested before every release.
+> Mistakes can still happen.
+
 ## Report a vulnerability
 
 - **On GitHub:** the repository's **Security** tab, **Report a vulnerability**, where the repository offers it (the
@@ -20,7 +24,3 @@ know that it is already being exploited. We keep you informed while we work on i
 ## Supported versions
 
 Security fixes go into the newest release only. Update to the newest release to get them.
-
-## Made with AI
-
-Made with the help of AI (Anthropic's Claude, GitHub Copilot) and tested before every release. Mistakes can still happen.
