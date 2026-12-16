@@ -11,6 +11,7 @@ infrastructure, automation, and web apps. Most of my current work is part of
 **[Kiwi Network](https://github.com/derlocke-ng/kiwi-network)**; smaller tools, experiments, and older
 projects are below.
 
+
 ## Featured projects
 
 | Project | What it is | Live GitHub counters |
