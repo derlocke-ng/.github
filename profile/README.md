@@ -1,6 +1,5 @@
-<img src="https://avatars.githubusercontent.com/u/120924385?v=4" width="180" align="right" alt="My sloth GitHub avatar">
-
 # Hi, I'm Maximilian Locke
+<img src="https://avatars.githubusercontent.com/u/120924385?v=4" width="180" align="right" alt="My sloth GitHub avatar">
 
 [![GitHub followers](https://img.shields.io/github/followers/derlocke-ng?style=flat-square&logo=github&label=followers)](https://github.com/derlocke-ng?tab=followers)
 [![Website](https://img.shields.io/badge/website-derlocke.com-0a7ea4?style=flat-square)](https://derlocke.com)
